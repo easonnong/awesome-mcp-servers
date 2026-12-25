@@ -196,6 +196,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Neo4j](https://github.com/neo4j-contrib/mcp-neo4j/)** - Neo4j graph database server (schema + read/write-cypher) and separate graph database backed memory
 - **[Neon](https://github.com/neondatabase/mcp-server-neon)** - Interact with the Neon serverless Postgres platform
 - **[Nebula-Block-Data/nebulablock-mcp-server](https://github.com/Nebula-Block-Data/nebulablock-mcp-server)** integrates with the fastmcp library to expose the full range of NebulaBlock API functionalities as accessible tools
+- **[NeoUGC](https://neougc.com/mcp)** - Official remote Streamable HTTP MCP server for [NeoUGC](https://neougc.com) (`https://neougc.com/api/mcp`). Free unauthenticated tools check live prices across 15 native-audio AI video models and 35 image models, search ad formulas, and quote ad budgets; scoped API-key tools run quote-guarded shot-by-shot Video Remakes.
 - **[Notion](https://github.com/makenotion/notion-mcp-server)** - Notion official MCP server
 - **[Notte](https://github.com/nottelabs/notte/tree/main/packages/notte-mcp)** - Leverage Notte Web AI agents & cloud browser sessions for scalable browser automation & scraping workflows
 - **[Norman Finance](https://github.com/norman-finance/norman-mcp-server)** - MCP server for managing accounting and taxes with Norman Finance.
